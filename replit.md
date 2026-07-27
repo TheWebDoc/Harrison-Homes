@@ -1,6 +1,6 @@
-# [Project name]
+# LJH Contracting
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+Marketing site for LJH Contracting, a high-end residential renovation company — single-page site with call/text/quote CTAs and a quote-request form that saves leads to the database.
 
 ## Run & Operate
 
@@ -30,7 +30,8 @@ _Populate as you build — non-obvious choices a reader couldn't infer from the 
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+- Single-page marketing site at `/` (artifacts/ljh-contracting) with hero quote form, project photo gallery from `attached_assets/`, and Call Now / Text Us / Request a Quote CTAs (placeholder phone (587) 555-0148).
+- Quote requests POST to `/api/quote-requests` and are stored in the `quote_requests` table (`lib/db/src/schema/quoteRequests.ts`).
 
 ## User preferences
 
