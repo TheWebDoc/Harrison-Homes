@@ -1,6 +1,7 @@
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { Hero } from "@/components/sections/hero";
+import { Reviews } from "@/components/sections/reviews";
 import { Services } from "@/components/sections/services";
 import { Gallery } from "@/components/sections/gallery";
 import { MobileCTA } from "@/components/mobile-cta";
@@ -12,6 +13,7 @@ export default function Home() {
       
       <main>
         <Hero />
+        <Reviews />
         <Services />
         <Gallery />
       </main>
