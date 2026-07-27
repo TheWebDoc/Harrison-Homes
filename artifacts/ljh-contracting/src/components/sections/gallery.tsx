@@ -4,6 +4,7 @@ import project3 from "@assets/481334575_643292251578779_5615997798119929784_n_17
 import project4 from "@assets/481453888_643292254912112_2605663316749252239_n_1785191882616.jpg";
 import project5 from "@assets/481249040_643291868245484_1348875653187746644_n_1785191891865.jpg";
 import project6 from "@assets/482301946_643291998245471_5860107437206902459_n_1785191900611.jpg";
+import project7 from "@assets/unnamed_(40)_1785194000856.webp";
 
 export function Gallery() {
   const images = [
@@ -12,7 +13,8 @@ export function Gallery() {
     project3,
     project4,
     project5,
-    project6
+    project6,
+    project7,
   ];
 
   return (
