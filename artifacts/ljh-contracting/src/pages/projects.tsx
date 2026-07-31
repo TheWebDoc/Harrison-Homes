@@ -10,6 +10,7 @@ import project4 from "@assets/481453888_643292254912112_2605663316749252239_n_17
 import project5 from "@assets/481249040_643291868245484_1348875653187746644_n_1785191891865.jpg";
 import project6 from "@assets/482301946_643291998245471_5860107437206902459_n_1785191900611.jpg";
 import project7 from "@assets/unnamed_(40)_1785194000856.webp";
+import galleryImg from "@assets/unnamed_(45)_1785526299119.webp";
 import kitchenImg from "@assets/481253251_643293044912033_7938471541932551375_n_1785191805137.jpg";
 import bathroomImg from "@assets/481258892_643293241578680_3559318435721720665_n_1785191801147.jpg";
 import staircaseImg from "@assets/481700750_643294031578601_7945113748569614756_n_1785191809143.jpg";
@@ -24,12 +25,13 @@ const RESIDENTIAL = [
   { src: project2, label: "Residential Project" },
   { src: project3, label: "Residential Project" },
   { src: project4, label: "Residential Project" },
+  { src: project5, label: "Residential Project" },
+  { src: project6, label: "Residential Project" },
+  { src: project7, label: "Feature Wall & Interior" },
 ];
 
 const COMMERCIAL = [
-  { src: project5, label: "Commercial Space — Interior Finishing" },
-  { src: project6, label: "Commercial Project" },
-  { src: project7, label: "Commercial — Feature Wall & Interior" },
+  { src: galleryImg, label: "Commercial Interior — Gallery & Retail Finishing" },
 ];
 
 function PhotoGrid({ items }: { items: { src: string; label: string }[] }) {
