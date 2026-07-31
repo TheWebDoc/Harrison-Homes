@@ -1,0 +1,42 @@
+Website development strategy and project logistics finalized with a decision on payment structure and design.
+
+Website Strategy and Design
+The site will focus on residential services with a project page for commercial work to establish an immediate online presence. A demo layout using inquiry forms and reviews was approved to boost credibility.
+
+Development Costs and Payments
+The project build costs 525 dollars total, including free hosting. A deposit of 260.25 dollars was decided as the mandatory payment to initiate development.
+
+Management and SEO Status
+The site will feature a user-friendly dashboard for content management using Netlify. Local search engine optimization efforts were deferred until the website is fully operational.
+
+
+Decisions
+Aligned
+Website structure and content strategy defined The website structure will feature distinct pages for home building and consultation, renovation work, and residential and commercial repair work, with a specific note included to highlight commercial projects.
+Commercial project presentation strategy Commercial projects will be displayed on a dedicated 'projects' page rather than on a separate commercial-specific landing page.
+Contact form placement strategy The website design will feature a lead submission form placed at the top of the homepage to increase conversion visibility.
+Website development pricing structure The project fee is set at a flat rate of 525 (tax included), with a 260 deposit required to commence development work.
+
+We've updated the Decisions section using your feedback.
+Let us know what you think: Helpful or Not Helpful
+
+
+Next steps
+[Website Doctor] Create projects page: Create a dedicated projects page to showcase the art gallery and other commercial work.
+[Website Doctor] Add website pages: Expand the website structure to include additional pages for services as discussed.
+[Liam Harrison] Provide deposit: Provide the deposit payment of 260.25 to begin the development process.
+[Website Doctor] Perform handover: Complete the final site launch and domain connection during the handover phase.
+[Website Doctor] Evaluate future updates: Assess the time and cost requirements for website updates once the new drone footage and project media are ready.
+
+
+Details
+Website Structure and Service Pages: Liam Harrison and the Website Doctor discuss the layout for the new website, specifically regarding how to organize home building, renovation, and repair services. Liam Harrison suggests potential layouts, including separate pages for home building, renovation, and repair, or utilizing a drop-down menu under residential and commercial categories. The Website Doctor recommends focusing on the residential side and using a project page to highlight commercial work rather than creating a separate commercial category, due to the limited scope of the current commercial portfolio (00:33:46).
+Future Website Maintenance: Liam Harrison inquires about the costs for updating the website with drone footage and content once two custom home projects are finished. The Website Doctor explains that they have an hourly rate but suggests a monthly option for better affordability, estimating that smaller, one-time updates would cost approximately $100 depending on the project size (00:35:25).
+Local SEO and Google Maps Ranking: The Website Doctor notes that Liam Harrison’s business is currently appearing on the fourth page of Google Maps, with 20 businesses per page. To improve visibility and lead generation, the Website Doctor offers a local SEO service priced at $149 per month. Liam Harrison decides to focus on the initial website launch first and revisit the SEO offer once the site is operational (00:36:22).
+Scheduling Future Communication: The participants discuss scheduling a follow-up conversation to continue the website development process (00:37:13). They coordinate their availability and agree to hold the next meeting on Friday at 4:00 PM (00:38:07).
+Business Rebranding and Project Context: Liam Harrison explains that the current website has been down for approximately six months while the business undergoes a rebrand to "Harrison Homes" (00:05:06). Liam Harrison is currently finishing two large-scale house projects and intends to rebrand the company toward larger home building rather than smaller renovations once these projects are complete in approximately three months (00:05:57).
+Website Development Strategy: The Website Doctor suggests launching the website now to establish a presence without excessive initial investment. The strategy involves building a site that can be kept intact for the future, allowing for a second "revamp" to update branding, photography, and content once the current major projects are finished (00:07:36).
+Demo Site Review and User Experience: The Website Doctor presents a pre-built demo site for review, which includes features such as an inquiry form at the top of the page, a list of services, and a section displaying five-star reviews to build credibility. Liam Harrison initially questions the placement of the form at the top of the page but accepts the design choice after the Website Doctor explains that it is a standard practice for capturing leads (00:08:26) (00:10:56). Both participants confirm they are local to the Edmonton area, which Liam Harrison identifies as an important factor for authenticity (00:09:11).
+Development Costs and Payment: The Website Doctor outlines a flat rate of $525, tax included, for the website build, noting there are no monthly hosting costs because they provide free hosting. The agreed payment structure requires an initial deposit of $260.25 to begin, with the remainder due upon completion and handover (00:16:45).
+Website Management and Technical Access: Liam Harrison asks about the ability to make minor changes to the site without needing professional assistance. The Website Doctor demonstrates that the site is built on Netlify and explains that it includes a user-friendly dashboard that allows the user to manage content and upload images, including the use of AI tools for assistance (00:17:47).
+Business Verification: Liam Harrison inquires about the Website Doctor's Google profile. The Website Doctor explains that they operate out of a rented office space and cannot display an address on Google to avoid suspension, as they lack a physical storefront with signage, which is a requirement for online marketing companies (00:18:46).
