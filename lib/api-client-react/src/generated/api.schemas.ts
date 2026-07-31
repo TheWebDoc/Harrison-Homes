@@ -10,9 +10,9 @@ export interface QuoteRequestInput {
   name: string;
   /** @minLength 7 */
   phone: string;
-  email?: string;
-  /** @minLength 1 */
-  service: string;
+  /** @minLength 3 */
+  email: string;
+  service?: string;
   message?: string;
 }
 
@@ -20,9 +20,9 @@ export interface QuoteRequest {
   id: number;
   name: string;
   phone: string;
+  email: string;
   /** @nullable */
-  email?: string | null;
-  service: string;
+  service?: string | null;
   /** @nullable */
   message?: string | null;
   createdAt: string;

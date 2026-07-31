@@ -10,9 +10,9 @@ export interface QuoteRequest {
   id: number;
   name: string;
   phone: string;
+  email: string;
   /** @nullable */
-  email?: string | null;
-  service: string;
+  service?: string | null;
   /** @nullable */
   message?: string | null;
   createdAt: string;

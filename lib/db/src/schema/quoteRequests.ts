@@ -7,7 +7,7 @@ export const quoteRequestsTable = pgTable("quote_requests", {
   name: text("name").notNull(),
   phone: text("phone").notNull(),
   email: text("email"),
-  service: text("service").notNull(),
+  service: text("service"),
   message: text("message"),
   createdAt: timestamp("created_at", { withTimezone: true })
     .notNull()

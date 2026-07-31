@@ -14,14 +14,15 @@ import * as zod from 'zod';
 
 export const createQuoteRequestBodyPhoneMin = 7;
 
+export const createQuoteRequestBodyEmailMin = 3;
 
 
 
 export const CreateQuoteRequestBody = zod.object({
   "name": zod.string().min(1),
   "phone": zod.string().min(createQuoteRequestBodyPhoneMin),
-  "email": zod.string().optional(),
-  "service": zod.string().min(1),
+  "email": zod.string().min(createQuoteRequestBodyEmailMin),
+  "service": zod.string().optional(),
   "message": zod.string().optional()
 })
 
@@ -29,8 +30,8 @@ export const CreateQuoteRequestResponse = zod.object({
   "id": zod.number(),
   "name": zod.string(),
   "phone": zod.string(),
-  "email": zod.string().nullish(),
-  "service": zod.string(),
+  "email": zod.string(),
+  "service": zod.string().nullish(),
   "message": zod.string().nullish(),
   "createdAt": zod.string()
 })

@@ -25,8 +25,8 @@ import { useToast } from "@/hooks/use-toast";
 const formSchema = z.object({
   name: z.string().min(2, "Name is required"),
   phone: z.string().min(7, "Valid phone number is required"),
-  email: z.string().email("Invalid email address").optional().or(z.literal("")),
-  service: z.string().min(1, "Please select a service"),
+  email: z.string().email("Valid email address is required"),
+  service: z.string().optional(),
   message: z.string().optional(),
 });
 
@@ -49,7 +49,7 @@ export function QuoteForm({ defaultService }: { defaultService?: string }) {
 
   function onSubmit(data: FormValues) {
     createQuote.mutate(
-      { data },
+      { data: { ...data, service: data.service || undefined } },
       {
         onSuccess: () => {
           toast({
@@ -106,7 +106,7 @@ export function QuoteForm({ defaultService }: { defaultService?: string }) {
           name="email"
           render={({ field }) => (
             <FormItem>
-              <FormLabel className="text-xs uppercase tracking-wider text-muted-foreground">Email (Optional)</FormLabel>
+              <FormLabel className="text-xs uppercase tracking-wider text-muted-foreground">Email *</FormLabel>
               <FormControl>
                 <Input type="email" className="rounded-none bg-gray-50/50 border-gray-200 focus-visible:ring-primary" {...field} />
               </FormControl>
@@ -120,7 +120,7 @@ export function QuoteForm({ defaultService }: { defaultService?: string }) {
           name="service"
           render={({ field }) => (
             <FormItem>
-              <FormLabel className="text-xs uppercase tracking-wider text-muted-foreground">Service Required *</FormLabel>
+              <FormLabel className="text-xs uppercase tracking-wider text-muted-foreground">Service Required</FormLabel>
               <Select onValueChange={field.onChange} defaultValue={field.value}>
                 <FormControl>
                   <SelectTrigger className="rounded-none bg-gray-50/50 border-gray-200 focus:ring-primary">

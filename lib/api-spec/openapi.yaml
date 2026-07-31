@@ -54,7 +54,7 @@ components:
   schemas:
     QuoteRequestInput:
       type: object
-      required: [name, phone, service]
+      required: [name, phone, email]
       properties:
         name:
           type: string
@@ -64,14 +64,14 @@ components:
           minLength: 7
         email:
           type: string
+          minLength: 3
         service:
           type: string
-          minLength: 1
         message:
           type: string
     QuoteRequest:
       type: object
-      required: [id, name, phone, service, createdAt]
+      required: [id, name, phone, email, createdAt]
       properties:
         id:
           type: integer
@@ -80,9 +80,9 @@ components:
         phone:
           type: string
         email:
-          type: ["string", "null"]
-        service:
           type: string
+        service:
+          type: ["string", "null"]
         message:
           type: ["string", "null"]
         createdAt:

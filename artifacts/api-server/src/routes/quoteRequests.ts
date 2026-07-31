@@ -19,8 +19,8 @@ router.post("/quote-requests", async (req, res) => {
       .values({
         name,
         phone,
-        email: email ?? null,
-        service,
+        email,
+        service: service ?? null,
         message: message ?? null,
       })
       .returning();
