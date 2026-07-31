@@ -4,13 +4,18 @@ import { MobileCTA } from "@/components/mobile-cta";
 import { Link, useRoute } from "wouter";
 import NotFound from "@/pages/not-found";
 import { ArrowLeft, ArrowRight, Check, Phone } from "lucide-react";
-import kitchenImg from "@assets/481253251_643293044912033_7938471541932551375_n_1785191805137.jpg";
 import bathroomImg from "@assets/481258892_643293241578680_3559318435721720665_n_1785191801147.jpg";
-import featureWallImg from "@assets/482215428_643293381578666_1918443043872545425_n_1785191830736.jpg";
 import staircaseImg from "@assets/481700750_643294031578601_7945113748569614756_n_1785191809143.jpg";
-import project1 from "@assets/481351218_643291934912144_8182744500303059157_n_1785191846458.jpg";
-import project5 from "@assets/481249040_643291868245484_1348875653187746644_n_1785191891865.jpg";
-import project7 from "@assets/unnamed_(40)_1785194000856.webp";
+import modernExteriorImg from "@assets/unnamed_(55)_1785528835040.webp";
+import basementStairsImg from "@assets/481813886_643291891578815_1714535556688229622_n_1785528934715.jpg";
+import stoneSkirtingImg from "@assets/486608750_9475840115825916_7971440852432963930_n_1785529047409.jpg";
+import darkKitchenImg from "@assets/unnamed_(51)_1785528786143.webp";
+import closetImg from "@assets/unnamed_(48)_1785528712168.webp";
+import fireplaceImg from "@assets/unnamed_(50)_1785528769121.webp";
+import marbleBathImg from "@assets/481675405_643294081578596_7957712439738192022_n_1785528888253.jpg";
+import flagstonePatioImg from "@assets/unnamed_(46)_1785528669498.webp";
+import circlePaversImg from "@assets/487211938_9475839929159268_5681003516244817454_n_1785529031571.jpg";
+import deckPaversImg from "@assets/486613481_9475839939159267_8951736078955447871_n_1785529062746.jpg";
 
 export const SERVICES = {
   "home-building": {
@@ -27,8 +32,8 @@ export const SERVICES = {
       "Budgeting & material selection",
       "Builder coordination",
     ],
-    hero: staircaseImg,
-    gallery: [staircaseImg, featureWallImg, project1],
+    hero: modernExteriorImg,
+    gallery: [staircaseImg, basementStairsImg, stoneSkirtingImg],
   },
   "renovation-work": {
     title: "Renovation Work",
@@ -44,8 +49,8 @@ export const SERVICES = {
       "Full home transformations",
       "Staircases & railings",
     ],
-    hero: kitchenImg,
-    gallery: [kitchenImg, bathroomImg, featureWallImg],
+    hero: darkKitchenImg,
+    gallery: [closetImg, fireplaceImg, marbleBathImg],
   },
   "repair": {
     title: "Residential & Commercial Repair",
@@ -61,8 +66,8 @@ export const SERVICES = {
       "Deck repairs",
       "Property manager services",
     ],
-    hero: bathroomImg,
-    gallery: [bathroomImg, project5, project7],
+    hero: flagstonePatioImg,
+    gallery: [circlePaversImg, deckPaversImg, bathroomImg],
   },
 } as const;
 

@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import kitchenImg from "@assets/481253251_643293044912033_7938471541932551375_n_1785191805137.jpg";
 import bathroomImg from "@assets/481258892_643293241578680_3559318435721720665_n_1785191801147.jpg";
-import staircaseImg from "@assets/481700750_643294031578601_7945113748569614756_n_1785191809143.jpg";
+import modernExteriorImg from "@assets/unnamed_(55)_1785528835040.webp";
 import { ArrowRight } from "lucide-react";
 
 export function Services() {
@@ -12,7 +12,7 @@ export function Services() {
       description:
         "We partner with homeowners on large-scale custom home projects — from initial consultation and design input through to final finishes. Our experience across full builds means you get a contractor who understands every phase.",
       highlights: ["Custom home builds", "Design consultation", "Project management", "New construction finishing"],
-      image: staircaseImg,
+      image: modernExteriorImg,
       href: "/services/home-building",
     },
     {

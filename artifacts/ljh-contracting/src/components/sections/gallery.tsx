@@ -5,15 +5,19 @@ import project4 from "@assets/481453888_643292254912112_2605663316749252239_n_17
 import project5 from "@assets/481249040_643291868245484_1348875653187746644_n_1785191891865.jpg";
 import project6 from "@assets/482301946_643291998245471_5860107437206902459_n_1785191900611.jpg";
 import project7 from "@assets/unnamed_(40)_1785194000856.webp";
+import tealWallImg from "@assets/unnamed_(56)_1785528849464.webp";
+import whiteKitchenImg from "@assets/481190320_633813999193271_2834680770124126546_n_1785529002069.jpg";
 
 export function Gallery() {
   const images = [
     project1,
     project2,
     project3,
+    tealWallImg,
     project4,
     project5,
     project6,
+    whiteKitchenImg,
     project7,
   ];
 
