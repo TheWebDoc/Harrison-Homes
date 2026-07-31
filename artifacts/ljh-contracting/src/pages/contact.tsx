@@ -31,7 +31,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-xs uppercase tracking-wider text-muted-foreground mb-0.5">Call Us</p>
-                  <a href="tel:5875550148" className="text-lg font-medium hover:text-primary transition-colors">(587) 555-0148</a>
+                  <a href="tel:7802635501" className="text-lg font-medium hover:text-primary transition-colors">(780) 263-5501</a>
                 </div>
               </li>
               <li className="flex items-center gap-4">
@@ -40,7 +40,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-xs uppercase tracking-wider text-muted-foreground mb-0.5">Text Us</p>
-                  <a href="sms:5875550148" className="text-lg font-medium hover:text-primary transition-colors">(587) 555-0148</a>
+                  <a href="sms:7802635501" className="text-lg font-medium hover:text-primary transition-colors">(780) 263-5501</a>
                 </div>
               </li>
               <li className="flex items-center gap-4">

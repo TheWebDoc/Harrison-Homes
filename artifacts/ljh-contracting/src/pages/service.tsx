@@ -100,7 +100,7 @@ export default function Service() {
                   Request a Quote <ArrowRight className="w-4 h-4" />
                 </Link>
                 <a
-                  href="tel:5875550148"
+                  href="tel:7802635501"
                   className="border border-primary text-primary px-8 py-4 font-bold uppercase tracking-widest text-xs hover:bg-primary/5 transition-colors inline-flex items-center gap-2"
                 >
                   <Phone className="w-4 h-4" /> Call Now

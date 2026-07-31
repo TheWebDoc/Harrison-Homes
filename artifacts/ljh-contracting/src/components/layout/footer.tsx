@@ -24,10 +24,10 @@ export function Footer() {
               Serving Edmonton &amp; Surrounding Area
             </p>
             <div className="flex gap-4">
-              <a href="tel:5875550148" aria-label="Call LJH Contracting" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
+              <a href="tel:7802635501" aria-label="Call LJH Contracting" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
                 <Phone className="w-5 h-5 text-white" />
               </a>
-              <a href="sms:5875550148" aria-label="Text LJH Contracting" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
+              <a href="sms:7802635501" aria-label="Text LJH Contracting" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
                 <MessageSquare className="w-5 h-5 text-white" />
               </a>
             </div>
@@ -65,11 +65,11 @@ export function Footer() {
             <ul className="space-y-4 text-gray-400">
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 shrink-0" />
-                <a href="tel:5875550148" className="hover:text-white transition-colors">(587) 555-0148</a>
+                <a href="tel:7802635501" className="hover:text-white transition-colors">(780) 263-5501</a>
               </li>
               <li className="flex items-center gap-3">
                 <MessageSquare className="w-4 h-4 shrink-0" />
-                <a href="sms:5875550148" className="hover:text-white transition-colors">Text Us anytime</a>
+                <a href="sms:7802635501" className="hover:text-white transition-colors">Text Us anytime</a>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 shrink-0 mt-0.5" />

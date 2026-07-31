@@ -98,7 +98,7 @@ export default function Projects() {
               <p className="text-gray-400">We work with business owners and property managers across Edmonton. Get in touch to discuss your space.</p>
             </div>
             <a
-              href="tel:5875550148"
+              href="tel:7802635501"
               className="shrink-0 bg-white text-slate-900 px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-gray-100 transition-colors flex items-center gap-2"
             >
               <Phone className="w-4 h-4" /> Call Now

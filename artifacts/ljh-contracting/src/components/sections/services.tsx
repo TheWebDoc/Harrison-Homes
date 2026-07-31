@@ -119,7 +119,7 @@ export function Services() {
             <Link href="/contact" className="bg-white text-primary px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-gray-100 transition-colors">
               Request a Quote
             </Link>
-            <a href="tel:5875550148" className="border border-white text-white px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-white/10 transition-colors">
+            <a href="tel:7802635501" className="border border-white text-white px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-white/10 transition-colors">
               Call Now
             </a>
           </div>

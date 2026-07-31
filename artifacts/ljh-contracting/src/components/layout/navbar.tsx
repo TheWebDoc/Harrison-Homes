@@ -73,11 +73,11 @@ export function Navbar() {
 
         {/* Desktop CTAs */}
         <div className="hidden md:flex items-center gap-4">
-          <a href="tel:5875550148" className="text-sm font-medium text-gray-600 hover:text-primary transition-colors flex items-center gap-2">
+          <a href="tel:7802635501" className="text-sm font-medium text-gray-600 hover:text-primary transition-colors flex items-center gap-2">
             <Phone className="w-4 h-4" />
-            (587) 555-0148
+            (780) 263-5501
           </a>
-          <a href="sms:5875550148" className="text-sm font-medium text-gray-600 hover:text-primary transition-colors flex items-center gap-2">
+          <a href="sms:7802635501" className="text-sm font-medium text-gray-600 hover:text-primary transition-colors flex items-center gap-2">
             <MessageSquare className="w-4 h-4" />
             Text Us
           </a>
@@ -124,10 +124,10 @@ export function Navbar() {
             )
           )}
           <div className="border-t border-gray-100 pt-4 flex flex-col gap-3">
-            <a href="tel:5875550148" className="flex items-center gap-2 text-gray-600">
-              <Phone className="w-4 h-4" /> (587) 555-0148
+            <a href="tel:7802635501" className="flex items-center gap-2 text-gray-600">
+              <Phone className="w-4 h-4" /> (780) 263-5501
             </a>
-            <a href="sms:5875550148" className="flex items-center gap-2 text-gray-600">
+            <a href="sms:7802635501" className="flex items-center gap-2 text-gray-600">
               <MessageSquare className="w-4 h-4" /> Text Us
             </a>
             <Button onClick={goToContact} className="w-full mt-2 font-semibold uppercase tracking-wider text-xs">

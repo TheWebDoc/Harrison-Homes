@@ -28,7 +28,7 @@ export function Gallery() {
             </p>
           </div>
           <div className="shrink-0">
-            <a href="sms:5875550148" className="inline-flex items-center gap-2 border-b-2 border-primary pb-1 font-bold uppercase tracking-widest text-sm hover:text-gray-600 hover:border-gray-600 transition-colors">
+            <a href="sms:7802635501" className="inline-flex items-center gap-2 border-b-2 border-primary pb-1 font-bold uppercase tracking-widest text-sm hover:text-gray-600 hover:border-gray-600 transition-colors">
               Text Us About Your Project
             </a>
           </div>
