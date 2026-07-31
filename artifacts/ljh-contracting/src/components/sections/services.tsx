@@ -1,14 +1,10 @@
+import { Link } from "wouter";
 import kitchenImg from "@assets/481253251_643293044912033_7938471541932551375_n_1785191805137.jpg";
 import bathroomImg from "@assets/481258892_643293241578680_3559318435721720665_n_1785191801147.jpg";
-import featureWallImg from "@assets/482215428_643293381578666_1918443043872545425_n_1785191830736.jpg";
 import staircaseImg from "@assets/481700750_643294031578601_7945113748569614756_n_1785191809143.jpg";
 import { ArrowRight } from "lucide-react";
 
 export function Services() {
-  const scrollToQuote = () => {
-    document.getElementById("quote-section")?.scrollIntoView({ behavior: "smooth" });
-  };
-
   const categories = [
     {
       title: "Home Building & Consultation",
@@ -17,7 +13,7 @@ export function Services() {
         "We partner with homeowners on large-scale custom home projects — from initial consultation and design input through to final finishes. Our experience across full builds means you get a contractor who understands every phase.",
       highlights: ["Custom home builds", "Design consultation", "Project management", "New construction finishing"],
       image: staircaseImg,
-      wide: true,
+      href: "/services/home-building",
     },
     {
       title: "Renovation Work",
@@ -26,7 +22,7 @@ export function Services() {
         "Full renovations, kitchens, bathrooms, basements, and feature walls. We handle the entire scope — demolition through to the final coat of paint — so you get a seamless result without juggling multiple trades.",
       highlights: ["Custom kitchens", "Bathroom renovations", "Basement developments", "Feature walls & carpentry"],
       image: kitchenImg,
-      wide: false,
+      href: "/services/renovation-work",
     },
     {
       title: "Residential & Commercial Repair",
@@ -35,7 +31,7 @@ export function Services() {
         "From drywall repairs and tile work to decks, flooring, and interior finishing for commercial spaces. We bring the same attention to detail to every job, no matter the size.",
       highlights: ["Drywall & painting", "Flooring installation", "Tile work", "Commercial interior finishing"],
       image: bathroomImg,
-      wide: false,
+      href: "/services/repair",
     },
   ];
 
@@ -52,7 +48,7 @@ export function Services() {
         </div>
 
         {/* Featured — Home Building (wide) */}
-        <div className="mb-12 group cursor-pointer" onClick={scrollToQuote}>
+        <Link href={categories[0].href} className="block mb-12 group cursor-pointer">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 overflow-hidden">
             <div className="relative aspect-[16/9] lg:aspect-auto overflow-hidden">
               <img
@@ -74,20 +70,17 @@ export function Services() {
                   </li>
                 ))}
               </ul>
-              <button
-                onClick={scrollToQuote}
-                className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-white group-hover:gap-4 transition-all"
-              >
-                Request a Consultation <ArrowRight className="w-4 h-4" />
-              </button>
+              <span className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-white group-hover:gap-4 transition-all">
+                Learn More <ArrowRight className="w-4 h-4" />
+              </span>
             </div>
           </div>
-        </div>
+        </Link>
 
         {/* Renovation + Repair — side by side */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
           {categories.slice(1).map((cat) => (
-            <div key={cat.title} className="group cursor-pointer flex flex-col" onClick={scrollToQuote}>
+            <Link key={cat.title} href={cat.href} className="group cursor-pointer flex flex-col">
               <div className="relative overflow-hidden mb-6 aspect-[4/3]">
                 <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500 z-10" />
                 <img
@@ -107,13 +100,10 @@ export function Services() {
                   </li>
                 ))}
               </ul>
-              <button
-                onClick={scrollToQuote}
-                className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-primary group-hover:gap-4 transition-all"
-              >
-                Inquire Now <ArrowRight className="w-4 h-4" />
-              </button>
-            </div>
+              <span className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-primary group-hover:gap-4 transition-all">
+                Learn More <ArrowRight className="w-4 h-4" />
+              </span>
+            </Link>
           ))}
         </div>
 
@@ -126,11 +116,11 @@ export function Services() {
             </p>
           </div>
           <div className="flex gap-4 shrink-0">
-            <a href="tel:5875550148" className="bg-white text-primary px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-gray-100 transition-colors">
+            <Link href="/contact" className="bg-white text-primary px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-gray-100 transition-colors">
+              Request a Quote
+            </Link>
+            <a href="tel:5875550148" className="border border-white text-white px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-white/10 transition-colors">
               Call Now
-            </a>
-            <a href="sms:5875550148" className="border border-white text-white px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-white/10 transition-colors">
-              Text Us
             </a>
           </div>
         </div>

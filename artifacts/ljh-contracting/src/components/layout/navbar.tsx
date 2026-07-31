@@ -4,29 +4,33 @@ import { Button } from "@/components/ui/button";
 import { useState } from "react";
 import logoImg from "@assets/311598600_178236344751041_6963493562844796996_n_1785191811608.jpg";
 
+const SERVICES_HREF = `${import.meta.env.BASE_URL}#services-section`;
+
 const NAV_LINKS = [
-  { label: "Services", href: "/#services" },
+  { label: "Services", href: SERVICES_HREF },
   { label: "Projects", href: "/projects" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
-  const [location] = useLocation();
-
-  const scrollToQuote = () => {
-    if (location !== "/") {
-      window.location.href = "/#quote-section";
-      return;
-    }
-    document.getElementById("quote-section")?.scrollIntoView({ behavior: "smooth" });
-    setOpen(false);
-  };
+  const [location, navigate] = useLocation();
 
   const handleServicesClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
     if (location === "/") {
-      e.preventDefault();
       document.getElementById("services-section")?.scrollIntoView({ behavior: "smooth" });
+    } else {
+      navigate("/");
+      setTimeout(() => {
+        document.getElementById("services-section")?.scrollIntoView({ behavior: "smooth" });
+      }, 100);
     }
+  };
+
+  const goToContact = () => {
+    navigate("/contact");
+    setOpen(false);
   };
 
   return (
@@ -45,16 +49,26 @@ export function Navbar() {
 
         {/* Desktop nav */}
         <nav className="hidden md:flex items-center gap-8">
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={link.href === "/#services" ? handleServicesClick : undefined}
-              className="text-sm font-semibold text-gray-600 hover:text-primary transition-colors tracking-wide"
-            >
-              {link.label}
-            </a>
-          ))}
+          {NAV_LINKS.map((link) =>
+            link.href === SERVICES_HREF ? (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={handleServicesClick}
+                className="text-sm font-semibold text-gray-600 hover:text-primary transition-colors tracking-wide"
+              >
+                {link.label}
+              </a>
+            ) : (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="text-sm font-semibold text-gray-600 hover:text-primary transition-colors tracking-wide"
+              >
+                {link.label}
+              </Link>
+            )
+          )}
         </nav>
 
         {/* Desktop CTAs */}
@@ -67,7 +81,7 @@ export function Navbar() {
             <MessageSquare className="w-4 h-4" />
             Text Us
           </a>
-          <Button onClick={scrollToQuote} className="font-semibold uppercase tracking-wider text-xs px-6">
+          <Button onClick={goToContact} className="font-semibold uppercase tracking-wider text-xs px-6">
             Request a Quote
           </Button>
         </div>
@@ -85,19 +99,30 @@ export function Navbar() {
       {/* Mobile menu */}
       {open && (
         <div className="md:hidden border-t border-gray-100 bg-white px-4 py-6 flex flex-col gap-4">
-          {NAV_LINKS.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={(e) => {
-                if (link.href === "/#services") handleServicesClick(e);
-                setOpen(false);
-              }}
-              className="text-base font-semibold text-gray-700 hover:text-primary transition-colors py-1"
-            >
-              {link.label}
-            </a>
-          ))}
+          {NAV_LINKS.map((link) =>
+            link.href === SERVICES_HREF ? (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={(e) => {
+                  handleServicesClick(e);
+                  setOpen(false);
+                }}
+                className="text-base font-semibold text-gray-700 hover:text-primary transition-colors py-1"
+              >
+                {link.label}
+              </a>
+            ) : (
+              <Link
+                key={link.href}
+                href={link.href}
+                onClick={() => setOpen(false)}
+                className="text-base font-semibold text-gray-700 hover:text-primary transition-colors py-1"
+              >
+                {link.label}
+              </Link>
+            )
+          )}
           <div className="border-t border-gray-100 pt-4 flex flex-col gap-3">
             <a href="tel:5875550148" className="flex items-center gap-2 text-gray-600">
               <Phone className="w-4 h-4" /> (587) 555-0148
@@ -105,7 +130,7 @@ export function Navbar() {
             <a href="sms:5875550148" className="flex items-center gap-2 text-gray-600">
               <MessageSquare className="w-4 h-4" /> Text Us
             </a>
-            <Button onClick={scrollToQuote} className="w-full mt-2 font-semibold uppercase tracking-wider text-xs">
+            <Button onClick={goToContact} className="w-full mt-2 font-semibold uppercase tracking-wider text-xs">
               Request a Quote
             </Button>
           </div>

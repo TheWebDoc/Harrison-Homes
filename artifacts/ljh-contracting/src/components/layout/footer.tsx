@@ -1,4 +1,5 @@
 import { Phone, MessageSquare, ArrowUp, MapPin } from "lucide-react";
+import { Link } from "wouter";
 import logoImg from "@assets/311598600_178236344751041_6963493562844796996_n_1785191811608.jpg";
 
 export function Footer() {
@@ -23,10 +24,10 @@ export function Footer() {
               Serving Edmonton &amp; Surrounding Area
             </p>
             <div className="flex gap-4">
-              <a href="tel:5875550148" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
+              <a href="tel:5875550148" aria-label="Call LJH Contracting" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
                 <Phone className="w-5 h-5 text-white" />
               </a>
-              <a href="sms:5875550148" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
+              <a href="sms:5875550148" aria-label="Text LJH Contracting" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
                 <MessageSquare className="w-5 h-5 text-white" />
               </a>
             </div>
@@ -36,14 +37,25 @@ export function Footer() {
           <div>
             <h4 className="text-lg font-serif mb-6">Services</h4>
             <ul className="space-y-3 text-gray-400">
-              <li>Home Building &amp; Consultation</li>
-              <li>Full Renovations</li>
+              <li>
+                <Link href="/services/home-building" className="hover:text-white transition-colors">
+                  Home Building &amp; Consultation
+                </Link>
+              </li>
+              <li>
+                <Link href="/services/renovation-work" className="hover:text-white transition-colors">
+                  Renovation Work
+                </Link>
+              </li>
+              <li>
+                <Link href="/services/repair" className="hover:text-white transition-colors">
+                  Residential &amp; Commercial Repair
+                </Link>
+              </li>
               <li>Custom Kitchens</li>
               <li>Bathroom Renovations</li>
               <li>Basement Developments</li>
               <li>Feature Walls &amp; Carpentry</li>
-              <li>Staircases</li>
-              <li>Residential &amp; Commercial Repair</li>
             </ul>
           </div>
 
@@ -65,9 +77,12 @@ export function Footer() {
               </li>
             </ul>
             <div className="mt-8 flex flex-col gap-4">
-              <a href="/projects" className="text-sm font-bold uppercase tracking-wider text-gray-400 hover:text-white transition-colors">
+              <Link href="/projects" className="text-sm font-bold uppercase tracking-wider text-gray-400 hover:text-white transition-colors">
                 View Projects
-              </a>
+              </Link>
+              <Link href="/contact" className="text-sm font-bold uppercase tracking-wider text-gray-400 hover:text-white transition-colors">
+                Contact Us
+              </Link>
               <button onClick={scrollToTop} className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider hover:text-gray-300 transition-colors">
                 Back to Top <ArrowUp className="w-4 h-4" />
               </button>

@@ -4,6 +4,8 @@ import { TooltipProvider } from '@/components/ui/tooltip';
 import NotFound from '@/pages/not-found';
 import Home from '@/pages/home';
 import Projects from '@/pages/projects';
+import Contact from '@/pages/contact';
+import Service from '@/pages/service';
 import { Route, Switch, Router as WouterRouter } from 'wouter';
 
 const queryClient = new QueryClient();
@@ -13,6 +15,8 @@ function Router() {
     <Switch>
       <Route path="/" component={Home} />
       <Route path="/projects" component={Projects} />
+      <Route path="/contact" component={Contact} />
+      <Route path="/services/:slug" component={Service} />
       <Route component={NotFound} />
     </Switch>
   );
