@@ -110,7 +110,7 @@ export function Services() {
         {/* CTA Banner */}
         <div className="bg-primary text-white p-12 md:p-16 flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="max-w-2xl">
-            <h3 className="text-3xl font-serif mb-4">Ready to start your project in Edmonton?</h3>
+            <h3 className="text-3xl font-serif mb-4">Ready to start your project?</h3>
             <p className="text-primary-foreground/80 text-lg">
               We manage extensive remodels from demolition to final polish. Let's discuss your vision.
             </p>
