@@ -2,6 +2,7 @@ import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { MobileCTA } from "@/components/mobile-cta";
 import { QuoteForm } from "@/components/quote-form";
+import { LocalProjectFaq } from "@/components/local-project-faq";
 import { Link } from "wouter";
 import { ArrowLeft, Phone, MessageSquare, MapPin, Clock } from "lucide-react";
 
@@ -19,9 +20,11 @@ export default function Contact() {
           {/* Left: Info */}
           <div>
             <p className="text-xs font-semibold tracking-widest text-muted-foreground uppercase mb-3">Get In Touch</p>
-            <h1 className="text-5xl lg:text-6xl font-serif text-primary mb-6">Contact Us</h1>
+            <h1 className="text-5xl lg:text-6xl font-serif text-primary mb-6">Contact Harrison Homes in Edmonton</h1>
             <p className="text-xl text-muted-foreground mb-10 leading-relaxed">
-              Tell us about your project and we'll get back to you with a consultation. Prefer to talk? Call or text us anytime.
+              Contact Harrison Homes in Edmonton to discuss a custom-home consultation,
+              renovation, or repair. Share your property details, inspiration, budget
+              range, and desired timing so Harrison Homes can discuss fit and next steps.
             </p>
 
             <ul className="space-y-6 mb-10">
@@ -65,11 +68,12 @@ export default function Contact() {
           </div>
 
           {/* Right: Form */}
-          <div className="bg-white p-8 lg:p-10 shadow-xl shadow-black/5 border border-gray-100 h-fit">
+          <div id="consultation-form" className="bg-white p-8 lg:p-10 shadow-xl shadow-black/5 border border-gray-100 h-fit scroll-mt-28">
             <h2 className="text-2xl font-serif mb-6">Request a Consultation</h2>
             <QuoteForm />
           </div>
         </div>
+        <LocalProjectFaq topic="contact" />
       </main>
 
       <Footer />

@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://harrison-homes.ca/sitemap.xml

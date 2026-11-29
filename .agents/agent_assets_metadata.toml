@@ -1,0 +1,114 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "bDd04lqdyjsF0RLZav-F2"
+uri = "file://artifacts/ljh-contracting/dist/ljh-contracting-site.zip"
+type = "unspecified"
+title = "Harrison Homes — latest website ZIP"
+description = "Latest production build with the fixed contact service dropdown and continuously scrolling reviews."
+logical_id = "4e046147-fb3f-4d38-8405-4cfa1c822be9"
+content_hash = "sha256:1e0ae01efa5c5fe91e868b15595fe75312dc008e8096cb7d6fee1fc1d81e3582"
+size = 5697119
+mtime_ms = 1789858160177
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/4e046147-fb3f-4d38-8405-4cfa1c822be9/1839651a-b187-4a42-8942-2841bee2ca55"
+storage_version_token = "1789858164321420"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "f02Qtk7sqXmfBsOmXeigv"
+uri = "file://artifacts/ljh-contracting/public/harrison-homes-logo.svg"
+type = "image"
+title = "Harrison Homes logo"
+description = "Transparent SVG wordmark for Harrison Homes, matching the current website branding."
+logical_id = "01952628-c2bb-4c43-8a8b-46865ad7a458"
+content_hash = "sha256:f38aed9ed3501f9648cd0c81cc6166713d8445b462ee6181fadcc2c4187b6d29"
+size = 483
+mtime_ms = 1790054467844
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/01952628-c2bb-4c43-8a8b-46865ad7a458/dc4bf17d-e077-41c9-ae68-7a860e089aed"
+storage_version_token = "1790054475598603"
+content_type = "image/svg+xml"
+
+[[outputs]]
+id = "6WPmQEgcAMeGNhOVP82SI"
+uri = "file://artifacts/ljh-contracting/dist/harrison-homes-scrunch-ready.zip"
+type = "unspecified"
+title = "Harrison Homes — Netlify ZIP"
+description = "Production-ready static site with prerendered pages, SEO metadata, sitemap, and Netlify redirects."
+logical_id = "a399837d-7528-436e-9581-14eb0f62dc71"
+content_hash = "sha256:bdf3b7dd4d1e57905294fbcfe75ab9efa45f5cb972be85a89ebcf4a8399ca49d"
+size = 5743784
+mtime_ms = 1790533025175
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/a399837d-7528-436e-9581-14eb0f62dc71/2f3a5969-d0e4-4406-a874-ced980f3064d"
+storage_version_token = "1790533152889053"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "JdDmXYkJhXEMtuHtqNfRv"
+uri = "file://artifacts/ljh-contracting/dist/harrison-homes-netlify-seo-google.zip"
+type = "unspecified"
+title = "Harrison Homes — latest Netlify ZIP"
+description = "Includes the latest SEO updates, Netlify caching rules, and Google Search Console verification file."
+logical_id = "8bdaa7a0-5c66-4b99-840e-7726fe6c65aa"
+content_hash = "sha256:70c87f6c126a9e50473bf46a4014c68fcc9c66bd1f88d0df09cf6115c5a096e1"
+size = 5745491
+mtime_ms = 1791424231510
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/8bdaa7a0-5c66-4b99-840e-7726fe6c65aa/a02c0546-cca6-45ac-bee2-803ee1544cf9"
+storage_version_token = "1791424238764666"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "voos9aGILmtcM6sYiPngl"
+uri = "file://artifacts/ljh-contracting/dist/harrison-homes-netlify-blog-aeo.zip"
+type = "unspecified"
+title = "Harrison Homes — Netlify ZIP"
+description = "Latest static site with the blog, AEO and SEO updates, 16 years of experience, Google verification, and Netlify caching rules."
+logical_id = "1ec5d585-ba4a-4295-815c-837dd9ba71b3"
+content_hash = "sha256:11112c92a8095029dcbc2f510531d698229e69e2941c59c2fbd4423ef81f9ca7"
+size = 5770685
+mtime_ms = 1791425359094
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/1ec5d585-ba4a-4295-815c-837dd9ba71b3/a4b5fc26-17aa-4e24-b183-86968d66c913"
+storage_version_token = "1791425363955418"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "7Zhst2GiVLTNhCE3h-4HT"
+uri = "file://artifacts/ljh-contracting/dist/harrison-homes-netlify-sitewide-updates.zip"
+type = "unspecified"
+title = "Harrison Homes — Netlify ZIP"
+description = "Latest website with all eight pages, site-wide SEO/AEO updates, blog, and Google Search Console verification file. Ready for Netlify upload."
+logical_id = "6cdede34-7189-49cc-849a-f251388cd972"
+content_hash = "sha256:af0c5a7d4049107a7d5e757ca2921d4a9cec44f24c3e7ce13ce9d856498a0ee0"
+size = 5790720
+mtime_ms = 1793247200894
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/6cdede34-7189-49cc-849a-f251388cd972/1214b674-8700-490c-a9f0-5e4c31338871"
+storage_version_token = "1793247205118899"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "YFGdldLZm2u8aNEaeqlTD"
+uri = "file://artifacts/ljh-contracting/dist/harrison-homes-netlify-updated-logos-and-blog.zip"
+type = "unspecified"
+title = "Harrison Homes — Latest Netlify ZIP"
+description = "Complete website with updated header and footer logos, matching browser icon, removed review arrows, and the new renovation planning article."
+logical_id = "c794a784-91a6-471c-afa5-8baba4385ddd"
+content_hash = "sha256:5426cd1b8b6bee6dae3376106ca2ca72943ad1d77ebd978715837f94dcdc3cc3"
+size = 5821582
+mtime_ms = 1794440574254
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/c794a784-91a6-471c-afa5-8baba4385ddd/660d9c8d-e87d-4fd6-836e-54b37928ec6f"
+storage_version_token = "1794440579722760"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "X6_QzLGCxxub-LMMxcGLX"
+uri = "file://artifacts/ljh-contracting/dist/harrison-homes-netlify-latest.zip"
+type = "unspecified"
+title = "Harrison Homes — Netlify ZIP"
+description = "Complete site with the new hero heading, Montserrat headings, 8 years of experience, new gallery photos, updated logos, and both blog posts."
+logical_id = "ab4e33d0-e9af-4e1f-a4f7-a38c62d35994"
+content_hash = "sha256:47816f1647674289d4fed01eb036041aac5e84f8b64e7f497da1970a7cbbc581"
+size = 7127983
+mtime_ms = 1795396859325
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/ab4e33d0-e9af-4e1f-a4f7-a38c62d35994/dcf5a10d-b66f-4cd0-9c91-2de648f7846e"
+storage_version_token = "1795396866086534"
+content_type = "application/octet-stream"

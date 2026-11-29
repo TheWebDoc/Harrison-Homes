@@ -1,9 +1,18 @@
 import { MapPin } from "lucide-react";
 import { Link } from "wouter";
+import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 
 export function ServiceArea() {
+  const { ref, isVisible } = useScrollReveal();
+
   return (
-    <section className="py-24 bg-secondary">
+    <section
+      id="service-area"
+      ref={ref as React.RefObject<HTMLElement>}
+      className={`py-24 scroll-mt-20 bg-secondary transition-all duration-700 ${
+        isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+      }`}
+    >
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Copy */}
@@ -25,20 +34,31 @@ export function ServiceArea() {
               href="/contact"
               className="inline-block bg-primary text-white px-8 py-4 font-bold uppercase tracking-widest text-xs hover:bg-primary/90 transition-colors"
             >
-              Request a Quote
+              Request a Consultation
             </Link>
           </div>
 
           {/* Map */}
-          <div className="relative aspect-[4/3] w-full overflow-hidden shadow-xl shadow-black/10 bg-gray-100">
-            <iframe
-              title="Map of Edmonton and surrounding area"
-              src="https://www.google.com/maps?q=Edmonton,+Alberta,+Canada&z=9&output=embed"
-              className="absolute inset-0 w-full h-full border-0"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
+          <div>
+            <div className="relative aspect-[4/3] w-full overflow-hidden shadow-xl shadow-black/10 bg-gray-100">
+              {/* Oversized + offset to crop out Google's "View larger map" overlay */}
+              <iframe
+                title="Map of Edmonton and surrounding area"
+                src="https://www.google.com/maps?q=Edmonton,+Alberta,+Canada&z=9&output=embed"
+                className="absolute border-0"
+                style={{ top: "-160px", left: "-8px", width: "calc(100% + 16px)", height: "calc(100% + 320px)" }}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+            </div>
+            <a
+              href="https://share.google/7KopDWNDvRhJfyKqz"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-4 w-full bg-white border border-primary text-primary px-8 py-4 font-bold uppercase tracking-widest text-xs hover:bg-primary hover:text-white transition-colors flex items-center justify-center gap-2"
+            >
+              <MapPin className="w-4 h-4" /> Find Us on Google
+            </a>
           </div>
         </div>
       </div>

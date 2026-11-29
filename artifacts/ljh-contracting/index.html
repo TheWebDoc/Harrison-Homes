@@ -2,23 +2,79 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
-    <title>LJH Contracting</title>
-    <meta name="description" content="LJH Contracting — built on Replit. Update this description to reflect the app." />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edmonton Home Renovations &amp; Custom Builds | Harrison Homes</title>
+    <meta name="description" content="Harrison Homes provides home renovations, custom home building consultation, kitchens, bathrooms, basements, and repairs in Edmonton and surrounding communities." />
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="LJH Contracting" />
-    <meta property="og:description" content="LJH Contracting — built on Replit. Update this description to reflect the app." />
+    <meta property="og:title" content="Edmonton Home Renovations &amp; Custom Builds | Harrison Homes" />
+    <meta property="og:description" content="Harrison Homes provides home renovations, custom home building consultation, kitchens, bathrooms, basements, and repairs in Edmonton and surrounding communities." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="LJH Contracting" />
-    <meta name="twitter:description" content="LJH Contracting — built on Replit. Update this description to reflect the app." />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="twitter:title" content="Edmonton Home Renovations &amp; Custom Builds | Harrison Homes" />
+    <meta name="twitter:description" content="Harrison Homes provides home renovations, custom home building consultation, kitchens, bathrooms, basements, and repairs in Edmonton and surrounding communities." />
+    <link rel="icon" type="image/png" href="%BASE_URL%harrison-homes-favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+        "@id": "https://harrison-homes.ca/#business",
+        "name": "Harrison Homes",
+        "url": "https://harrison-homes.ca/",
+        "description": "Harrison Homes brings 8 years of experience to home renovations, custom home building consultation, and residential and commercial repair in Edmonton and surrounding communities.",
+        "telephone": "+1-780-263-5501",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Edmonton",
+          "addressRegion": "AB",
+          "addressCountry": "CA"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Edmonton" },
+          { "@type": "City", "name": "St. Albert" },
+          { "@type": "City", "name": "Sherwood Park" },
+          { "@type": "City", "name": "Spruce Grove" },
+          { "@type": "City", "name": "Leduc" },
+          { "@type": "City", "name": "Beaumont" }
+        ]
+      }
+    </script>
   </head>
   <body>
+    <!-- Hidden static form so Netlify's build-time form detection registers the "contact" form -->
+    <form
+      name="contact"
+      method="POST"
+      action="/"
+      data-netlify="true"
+      netlify-honeypot="bot-field"
+      hidden
+    >
+      <input type="text" name="bot-field" />
+      <input type="text" name="name" />
+      <input type="tel" name="phone" />
+      <input type="email" name="email" />
+      <input type="text" name="service" />
+      <textarea name="message"></textarea>
+    </form>
     <div id="root"></div>
+    <noscript>
+      <style>
+        .opacity-0 { opacity: 1 !important; }
+        .translate-y-6, .translate-y-8 { transform: none !important; }
+      </style>
+      <p>
+        Harrison Homes offers renovations, custom home-building consultation,
+        and repair services in Edmonton and area. Explore
+        <a href="/services/renovation-work">renovation services</a>,
+        <a href="/projects">recent projects</a>,
+        <a href="/blog">homeowner guides</a>, or
+        <a href="/contact">request a consultation</a>. The page content is
+        available below without JavaScript.
+      </p>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

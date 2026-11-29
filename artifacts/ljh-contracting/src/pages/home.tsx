@@ -1,11 +1,15 @@
 import { Navbar } from "@/components/layout/navbar";
 import { Footer } from "@/components/layout/footer";
 import { Hero } from "@/components/sections/hero";
-import { Reviews } from "@/components/sections/reviews";
-import { Services } from "@/components/sections/services";
-import { Gallery } from "@/components/sections/gallery";
-import { ServiceArea } from "@/components/sections/service-area";
+import { Reviews } from "@/components/sections/reviews-enhanced";
+import { Services } from "@/components/sections/services-enhanced";
+import { ServiceArea } from "@/components/sections/service-area-enhanced";
 import { MobileCTA } from "@/components/mobile-cta";
+import { StatsStrip } from "@/components/stats-strip";
+import { HowWeWork } from "@/components/how-we-work";
+import { ProjectStories } from "@/components/project-stories";
+import { HomeownersFaq } from "@/components/homeowners-faq";
+import { LocalPlanningContext } from "@/components/local-project-faq";
 import { useEffect } from "react";
 
 export default function Home() {
@@ -22,10 +26,14 @@ export default function Home() {
       
       <main>
         <Hero />
+        <StatsStrip />
         <Reviews />
         <Services />
-        <Gallery />
         <ServiceArea />
+        <ProjectStories />
+        <HowWeWork />
+        <LocalPlanningContext />
+        <HomeownersFaq />
       </main>
 
       <Footer />

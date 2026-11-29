@@ -1,4 +1,4 @@
-import { useRef, useEffect } from "react";
+import { useRef, useEffect, useState } from "react";
 
 const REVIEWS = [
   {
@@ -20,16 +20,6 @@ const REVIEWS = [
     name: "Piyush Sethi",
     rating: 5,
     text: "Liam was great. He was professional, on time and built this ascent wall. I will use his services again.",
-  },
-  {
-    name: "Theresa Truong",
-    rating: 5,
-    text: "I hired Liam with LJH Contracting as he was able to articulate my vision, and selected quality materials that fit my budget. In planning the renovations, he was professional and knowledgeable. He maintained good line of communications along the way. I highly recommend Liam for your small to large scale renovations.",
-  },
-  {
-    name: "Errol Guda",
-    rating: 5,
-    text: "I contacted LJH Contracting for a quote on a Feature Wall and got a response almost immediately. Liam was very accommodating, professional and easy to communicate with. The final outcome was amazing! Liam was able to bring my vision to life and his attention to detail was on point. I highly recommend LJH Contracting!",
   },
   {
     name: "Kelsi Bell",
@@ -55,16 +45,6 @@ const REVIEWS = [
     name: "Marius Ly",
     rating: 5,
     text: "I've used Liam for a few projects and I will continue to use his services. He is fair, informative and just gets the job done well. Highly recommend.",
-  },
-  {
-    name: "Lucas Turchet",
-    rating: 5,
-    text: "If you are looking for care, reliability and honesty, LJH Contracting should be your go-to for both interior and exterior home renovations. The quality assurance and individualism the company presents is like none other. They take absolute pride and responsibility in their work. 10/10 would recommend.",
-  },
-  {
-    name: "Angela Bugera",
-    rating: 5,
-    text: "LJH did a smaller renovation for my business space. They did a wonderful job, and were knowledgeable and mindful of building codes and regulations. The word that comes to mind is 'trustworthy'.",
   },
   {
     name: "Nathan Lefebvre",
@@ -120,49 +100,113 @@ function ReviewCard({ review }: { review: (typeof REVIEWS)[0] }) {
 
 export function Reviews() {
   const trackRef = useRef<HTMLDivElement>(null);
+  const [isDragging, setIsDragging] = useState(false);
+  const positionRef = useRef(0);
+  const dragStartRef = useRef(0);
+  const draggingRef = useRef(false);
 
+  const doubled = [...REVIEWS, ...REVIEWS];
+
+  // Single rAF lifecycle for the marquee: runs once, reads refs each frame
   useEffect(() => {
     const track = trackRef.current;
     if (!track) return;
 
-    let animationId: number;
-    let position = 0;
-    const speed = 0.5; // px per frame
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    // Total width of one set of cards (will be half the track since we duplicate)
-    const getHalfWidth = () => track.scrollWidth / 2;
+    let rafId: number;
+    const speed = 0.5;
 
-    const animate = () => {
-      position += speed;
-      if (position >= getHalfWidth()) {
-        position = 0;
-      }
-      track.style.transform = `translateX(-${position}px)`;
-      animationId = requestAnimationFrame(animate);
+    const applyTransform = () => {
+      track.style.transform = `translateX(-${positionRef.current}px)`;
     };
 
-    animationId = requestAnimationFrame(animate);
-
-    // Pause on hover
-    const pause = () => cancelAnimationFrame(animationId);
-    const resume = () => { animationId = requestAnimationFrame(animate); };
-    track.addEventListener("mouseenter", pause);
-    track.addEventListener("mouseleave", resume);
+    const step = () => {
+      if (!draggingRef.current && !reduceMotion) {
+        const halfWidth = track.scrollWidth / 2;
+        positionRef.current += speed;
+        if (positionRef.current >= halfWidth) {
+          positionRef.current = 0;
+        }
+        applyTransform();
+      }
+      rafId = requestAnimationFrame(step);
+    };
+    rafId = requestAnimationFrame(step);
 
     return () => {
-      cancelAnimationFrame(animationId);
-      track.removeEventListener("mouseenter", pause);
-      track.removeEventListener("mouseleave", resume);
+      cancelAnimationFrame(rafId);
     };
   }, []);
 
-  const doubled = [...REVIEWS, ...REVIEWS];
+  const handleDragStart = (e: React.MouseEvent | React.TouchEvent) => {
+    setIsDragging(true);
+    draggingRef.current = true;
+    dragStartRef.current = "touches" in e ? e.touches[0].pageX : e.pageX;
+  };
+
+  // Window-level drag listeners, attached only while dragging
+  useEffect(() => {
+    if (!isDragging) return;
+
+    const handleDragMove = (e: MouseEvent | TouchEvent) => {
+      const currentX = "touches" in e ? e.touches[0].pageX : (e as MouseEvent).pageX;
+      const diff = dragStartRef.current - currentX;
+      positionRef.current = Math.max(0, positionRef.current + diff);
+
+      const track = trackRef.current;
+      if (track) {
+        const halfWidth = track.scrollWidth / 2;
+        if (positionRef.current >= halfWidth) {
+          positionRef.current = 0;
+        }
+        track.style.transform = `translateX(-${positionRef.current}px)`;
+      }
+      dragStartRef.current = currentX;
+    };
+
+    const handleDragEnd = () => {
+      draggingRef.current = false;
+      setIsDragging(false);
+    };
+
+    window.addEventListener("mousemove", handleDragMove);
+    window.addEventListener("mouseup", handleDragEnd);
+    window.addEventListener("touchmove", handleDragMove);
+    window.addEventListener("touchend", handleDragEnd);
+    return () => {
+      window.removeEventListener("mousemove", handleDragMove);
+      window.removeEventListener("mouseup", handleDragEnd);
+      window.removeEventListener("touchmove", handleDragMove);
+      window.removeEventListener("touchend", handleDragEnd);
+    };
+  }, [isDragging]);
 
   return (
     <section className="py-16 bg-slate-50 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10 text-center">
-        <p className="text-xs font-semibold tracking-widest text-slate-400 uppercase mb-2">What Our Clients Say</p>
-        <h2 className="text-3xl font-serif font-bold text-slate-900">5 Stars Across the Board</h2>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://harrison-homes.ca/#business",
+          name: "Harrison Homes",
+          url: "https://harrison-homes.ca/",
+          review: REVIEWS.map((review) => ({
+            "@type": "Review",
+            author: { "@type": "Person", name: review.name },
+            reviewBody: review.text,
+            reviewRating: { "@type": "Rating", ratingValue: review.rating, bestRating: 5, worstRating: 1 },
+          })),
+        }).replaceAll("<", "\\u003c") }}
+      />
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
+        <div className="flex items-end justify-between">
+          <div className="text-center flex-1">
+            <p className="text-xs font-semibold tracking-widest text-slate-400 uppercase mb-2">What Our Clients Say</p>
+            <h2 className="text-3xl font-serif font-bold text-slate-900">5 Stars Across the Board</h2>
+          </div>
+        </div>
       </div>
 
       <div className="relative">
@@ -170,7 +214,13 @@ export function Reviews() {
         <div className="pointer-events-none absolute left-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-r from-slate-50 to-transparent" />
         <div className="pointer-events-none absolute right-0 top-0 bottom-0 w-24 z-10 bg-gradient-to-l from-slate-50 to-transparent" />
 
-        <div className="flex" ref={trackRef} style={{ willChange: "transform" }}>
+        <div 
+          className={`flex select-none ${isDragging ? 'cursor-grabbing' : 'cursor-grab'}`} 
+          ref={trackRef} 
+          style={{ willChange: "transform" }}
+          onMouseDown={handleDragStart}
+          onTouchStart={handleDragStart}
+        >
           {doubled.map((review, i) => (
             <ReviewCard key={i} review={review} />
           ))}

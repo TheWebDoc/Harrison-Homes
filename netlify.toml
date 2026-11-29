@@ -1,0 +1,7 @@
+[build]
+  command = "pnpm --filter @workspace/ljh-contracting run build"
+  publish = "artifacts/ljh-contracting/dist/public"
+
+# Pages are prerendered at build time. No SSR functions or per-request builds
+# are needed. Cache rules and fallback routing live in public/_headers and
+# public/_redirects so they also apply to manual Netlify uploads.

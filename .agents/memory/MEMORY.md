@@ -1,0 +1,3 @@
+- [Runtime overlay diagnostics](runtime-overlay-diagnostics.md) — generic Replit runtime errors may reflect a stale browser session; verify again after a managed workflow restart.
+- [Customer review attribution](customer-review-attribution.md) — never silently replace an older brand name in a customer's attributed review with the new one.
+- [Confirmed business experience](business-experience.md) — the user corrected the claim to 8 years of experience; do not infer a founding year or certifications.

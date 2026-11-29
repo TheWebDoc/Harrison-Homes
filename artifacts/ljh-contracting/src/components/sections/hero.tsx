@@ -4,28 +4,41 @@ import staircaseImg from "@assets/481700750_643294031578601_7945113748569614756_
 export function Hero() {
   return (
     <section className="relative min-h-[90vh] flex items-stretch bg-secondary overflow-hidden">
-      <div className="absolute inset-0 w-full h-full flex lg:hidden opacity-10">
-        <img src={staircaseImg} alt="Staircase" className="w-full h-full object-cover" />
+      <div className="absolute inset-0 w-full h-full flex lg:hidden opacity-10" aria-hidden="true">
+        <img src={staircaseImg} alt="" aria-hidden="true" className="w-full h-full object-cover" />
       </div>
 
       <div className="container mx-auto px-4 flex flex-col lg:flex-row relative z-10">
         {/* Left Side: Copy and Form */}
         <div className="w-full lg:w-5/12 py-16 lg:py-24 flex flex-col justify-center lg:pr-12 xl:pr-16">
           <div className="mb-10 animate-in fade-in slide-in-from-bottom-8 duration-700">
-            <span className="inline-block py-1 px-3 bg-primary/10 text-primary text-xs font-bold uppercase tracking-widest mb-6">
-              Premium Contracting
-            </span>
             <h1 className="text-5xl lg:text-6xl font-serif text-primary leading-[1.1] mb-6">
-              Confident Craftsmanship. Flawless Finish.
+              Build, renovate, repair
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              We specialize in high-end residential renovations. From custom kitchens to complete home transformations, our work speaks for itself.
+              Harrison Homes provides custom home-building consultation, renovations,
+              and repair services in Edmonton, backed by 8 years of experience.
+              Discuss your property, layout, finishes, budget, and timeline with
+              Harrison Homes before confirming the project scope.
             </p>
+            <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
+              Serving Edmonton, St. Albert, Sherwood Park, Spruce Grove, Leduc,
+              and Beaumont.{" "}
+              <a href="#service-area" className="underline underline-offset-4 hover:text-primary">
+                Explore our service area
+              </a>
+            </p>
+            <a
+              href="#quote-section"
+              className="mt-5 inline-block text-sm font-semibold text-primary underline underline-offset-4"
+            >
+              Request a renovation consultation
+            </a>
           </div>
 
           {/* Quote Form */}
           <div id="quote-section" className="bg-white p-8 shadow-xl shadow-black/5 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-150">
-            <h3 className="text-2xl font-serif mb-6">Request a Consultation</h3>
+            <h2 className="text-2xl font-serif mb-6">Request a Consultation</h2>
             <QuoteForm />
           </div>
         </div>

@@ -1,6 +1,5 @@
 import { Phone, MessageSquare, ArrowUp, MapPin } from "lucide-react";
 import { Link } from "wouter";
-import logoImg from "@assets/311598600_178236344751041_6963493562844796996_n_1785191811608.jpg";
 
 export function Footer() {
   const scrollToTop = () => {
@@ -13,21 +12,32 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           {/* Brand */}
           <div className="col-span-1 lg:col-span-2">
-            <div className="bg-white inline-block p-2 mb-6">
-              <img src={logoImg} alt="LJH Contracting" className="h-12 object-contain mix-blend-multiply" />
-            </div>
+            <Link href="/" className="inline-block bg-white p-3 mb-6">
+              <img
+                src={`${import.meta.env.BASE_URL}harrison-homes-header-logo.webp`}
+                alt="Harrison Homes"
+                width={328}
+                height={240}
+                className="h-28 w-auto object-contain"
+              />
+            </Link>
             <p className="text-gray-400 max-w-md mb-4 text-lg">
-              High-end residential renovations and contracting in Edmonton, AB. Delivering unmatched craftsmanship and exceptional service.
+              Harrison Homes provides custom home-building consultation and
+              renovations in Edmonton, Alberta, with 8 years of experience.
             </p>
             <p className="flex items-center gap-2 text-gray-500 text-sm mb-8">
               <MapPin className="w-4 h-4 shrink-0" />
               Serving Edmonton &amp; Surrounding Area
             </p>
+            <address className="not-italic text-gray-400 text-sm mb-6">
+              Harrison Homes · Edmonton, Alberta, Canada<br />
+              <a href="tel:7802635501" className="underline underline-offset-4 hover:text-white">(780) 263-5501</a>
+            </address>
             <div className="flex gap-4">
-              <a href="tel:7802635501" aria-label="Call LJH Contracting" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
+              <a href="tel:7802635501" aria-label="Call Harrison Homes" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
                 <Phone className="w-5 h-5 text-white" />
               </a>
-              <a href="sms:7802635501" aria-label="Text LJH Contracting" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
+              <a href="sms:7802635501" aria-label="Text Harrison Homes" className="bg-white/10 hover:bg-white/20 transition-colors p-3 rounded-full">
                 <MessageSquare className="w-5 h-5 text-white" />
               </a>
             </div>
@@ -52,10 +62,6 @@ export function Footer() {
                   Residential &amp; Commercial Repair
                 </Link>
               </li>
-              <li>Custom Kitchens</li>
-              <li>Bathroom Renovations</li>
-              <li>Basement Developments</li>
-              <li>Feature Walls &amp; Carpentry</li>
             </ul>
           </div>
 
@@ -78,7 +84,10 @@ export function Footer() {
             </ul>
             <div className="mt-8 flex flex-col gap-4">
               <Link href="/projects" className="text-sm font-bold uppercase tracking-wider text-gray-400 hover:text-white transition-colors">
-                View Projects
+                View Portfolio
+              </Link>
+              <Link href="/blog" className="text-sm font-bold uppercase tracking-wider text-gray-400 hover:text-white transition-colors">
+                Blog
               </Link>
               <Link href="/contact" className="text-sm font-bold uppercase tracking-wider text-gray-400 hover:text-white transition-colors">
                 Contact Us
@@ -91,7 +100,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between text-sm text-gray-500 gap-2">
-          <p>&copy; {new Date().getFullYear()} LJH Contracting. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Harrison Homes. All rights reserved.</p>
           <p>Edmonton, AB — Residential &amp; Commercial Contracting</p>
         </div>
       </div>

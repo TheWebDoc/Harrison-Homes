@@ -1,27 +1,35 @@
 import { Link } from "wouter";
 import kitchenImg from "@assets/481253251_643293044912033_7938471541932551375_n_1785191805137.jpg";
-import bathroomImg from "@assets/481258892_643293241578680_3559318435721720665_n_1785191801147.jpg";
-import modernExteriorImg from "@assets/unnamed_(55)_1785528835040.webp";
+import artGalleryImg from "@assets/unnamed_(45)_1785526299119.webp";
+import modernExteriorImg from "@assets/482301946_643291998245471_5860107437206902459_n_1786145595864.jpg";
 import { ArrowRight } from "lucide-react";
+import { useScrollReveal } from "@/hooks/use-scroll-reveal";
 
 export function Services() {
+  const { ref: headerRef, isVisible: headerVisible } = useScrollReveal();
+  const { ref: featuredRef, isVisible: featuredVisible } = useScrollReveal();
+  const { ref: cardsRef, isVisible: cardsVisible } = useScrollReveal();
+  const { ref: ctaRef, isVisible: ctaVisible } = useScrollReveal();
+
   const categories = [
     {
       title: "Home Building & Consultation",
       tagline: "From vision to keys in hand",
       description:
-        "We partner with homeowners on large-scale custom home projects — from initial consultation and design input through to final finishes. Our experience across full builds means you get a contractor who understands every phase.",
+        "Looking for custom home builders in Edmonton? Discuss your property, custom layout, budget, and design priorities with Harrison Homes, from initial consultation and design input through to final finishes.",
       highlights: ["Custom home builds", "Design consultation", "Project management", "New construction finishing"],
       image: modernExteriorImg,
+      imageAlt: "Backyard with a curved putting green, gravel border, and deck",
       href: "/services/home-building",
     },
     {
       title: "Renovation Work",
       tagline: "Transform any space",
       description:
-        "Full renovations, kitchens, bathrooms, basements, and feature walls. We handle the entire scope — demolition through to the final coat of paint — so you get a seamless result without juggling multiple trades.",
+        "Full-home transformations and high-end renovations for kitchens, bathrooms, basements, and feature walls. Discuss layouts, cabinetry, tile, lighting, and finish priorities alongside your budget and existing home.",
       highlights: ["Custom kitchens", "Bathroom renovations", "Basement developments", "Feature walls & carpentry"],
       image: kitchenImg,
+      imageAlt: "Light kitchen with island and pendant lighting",
       href: "/services/renovation-work",
     },
     {
@@ -30,7 +38,8 @@ export function Services() {
       description:
         "From drywall repairs and tile work to decks, flooring, and interior finishing for commercial spaces. We bring the same attention to detail to every job, no matter the size.",
       highlights: ["Drywall & painting", "Flooring installation", "Tile work", "Commercial interior finishing"],
-      image: bathroomImg,
+      image: artGalleryImg,
+      imageAlt: "Gallery interior with framed art and display tables",
       href: "/services/repair",
     },
   ];
@@ -39,7 +48,12 @@ export function Services() {
     <section id="services-section" className="py-24 bg-white">
       <div className="container mx-auto px-4">
         {/* Header */}
-        <div className="max-w-3xl mx-auto text-center mb-20">
+        <div
+          ref={headerRef as React.RefObject<HTMLDivElement>}
+          className={`max-w-3xl mx-auto text-center mb-20 transition-all duration-700 ${
+            headerVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          }`}
+        >
           <p className="text-xs font-semibold tracking-widest text-muted-foreground uppercase mb-3">What We Do</p>
           <h2 className="text-4xl lg:text-5xl font-serif text-primary mb-6">Our Services</h2>
           <p className="text-lg text-muted-foreground">
@@ -48,13 +62,20 @@ export function Services() {
         </div>
 
         {/* Featured — Home Building (wide) */}
-        <Link href={categories[0].href} className="block mb-12 group cursor-pointer">
+        <Link
+          href={categories[0].href}
+          ref={featuredRef as React.RefObject<HTMLAnchorElement>}
+          className={`block mb-12 group cursor-pointer transition-all duration-700 ${
+            featuredVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          }`}
+        >
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-0 overflow-hidden">
             <div className="relative aspect-[16/9] lg:aspect-auto overflow-hidden">
               <img
                 src={categories[0].image}
-                alt={categories[0].title}
+                alt={categories[0].imageAlt}
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                loading="lazy"
               />
               <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors duration-500" />
             </div>
@@ -78,15 +99,26 @@ export function Services() {
         </Link>
 
         {/* Renovation + Repair — side by side */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
-          {categories.slice(1).map((cat) => (
-            <Link key={cat.title} href={cat.href} className="group cursor-pointer flex flex-col">
+        <div
+          ref={cardsRef as React.RefObject<HTMLDivElement>}
+          className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20"
+        >
+          {categories.slice(1).map((cat, index) => (
+            <Link
+              key={cat.title}
+              href={cat.href}
+              className={`group cursor-pointer flex flex-col transition-all duration-700 ${
+                cardsVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+              }`}
+              style={{ transitionDelay: cardsVisible ? `${index * 150}ms` : "0ms" }}
+            >
               <div className="relative overflow-hidden mb-6 aspect-[4/3]">
                 <div className="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors duration-500 z-10" />
                 <img
                   src={cat.image}
-                  alt={cat.title}
+                  alt={cat.imageAlt}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  loading="lazy"
                 />
               </div>
               <span className="text-xs font-semibold tracking-widest text-muted-foreground uppercase mb-2">{cat.tagline}</span>
@@ -108,7 +140,12 @@ export function Services() {
         </div>
 
         {/* CTA Banner */}
-        <div className="bg-primary text-white p-12 md:p-16 flex flex-col md:flex-row items-center justify-between gap-8">
+        <div
+          ref={ctaRef as React.RefObject<HTMLDivElement>}
+          className={`bg-primary text-white p-12 md:p-16 flex flex-col md:flex-row items-center justify-between gap-8 transition-all duration-700 ${
+            ctaVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
+          }`}
+        >
           <div className="max-w-2xl">
             <h3 className="text-3xl font-serif mb-4">Ready to start your project?</h3>
             <p className="text-primary-foreground/80 text-lg">
