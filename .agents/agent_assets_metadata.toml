@@ -112,3 +112,17 @@ mtime_ms = 1795396859325
 storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/ab4e33d0-e9af-4e1f-a4f7-a38c62d35994/dcf5a10d-b66f-4cd0-9c91-2de648f7846e"
 storage_version_token = "1795396866086534"
 content_type = "application/octet-stream"
+
+[[outputs]]
+id = "cFo4ZZWzVngqc6z5HKBnb"
+uri = "file://artifacts/ljh-contracting/dist/harrison-homes-netlify-custom-home-cost-blog.zip"
+type = "unspecified"
+title = "Harrison Homes — Latest Netlify ZIP"
+description = "Complete updated website including the new custom-home cost article and all previous updates. Extract before uploading to Netlify."
+logical_id = "f544ae24-b4a8-425b-b0bb-cabac74329ce"
+content_hash = "sha256:c63c803e0770d51cd4aecde82b05616a9d02d4bf0b6362582e15452a1dc412d8"
+size = 7141634
+mtime_ms = 1796111993068
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/f544ae24-b4a8-425b-b0bb-cabac74329ce/84cdd21f-6e23-40b9-b636-858f35f684b8"
+storage_version_token = "1796112002602012"
+content_type = "application/octet-stream"
