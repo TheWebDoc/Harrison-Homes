@@ -51,6 +51,14 @@ export const pages = [
       "Read Harrison Homes guides for Edmonton homeowners planning custom homes and renovations, starting with practical advice on choosing a home builder.",
   },
   {
+    pathname: "/blog/cost-to-build-custom-home-edmonton",
+    output: "blog/cost-to-build-custom-home-edmonton/index.html",
+    title: "Cost to Build a Custom Home Edmonton | Harrison Homes",
+    description:
+      "Explore Edmonton custom-home cost factors with Harrison Homes, including lot preparation, design, finishes, energy performance, permits, and budget planning.",
+    articleHeadline: "What Affects the Cost to Build a Custom Home in Edmonton?",
+  },
+  {
     pathname: "/blog/planning-home-renovations-edmonton",
     output: "blog/planning-home-renovations-edmonton/index.html",
     title: "Home Renovations Edmonton: Planning | Harrison Homes",
