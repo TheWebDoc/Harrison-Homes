@@ -23,7 +23,9 @@ export function Footer() {
             </Link>
             <p className="text-gray-400 max-w-md mb-4 text-lg">
               Harrison Homes provides custom home-building consultation and
-              renovations in Edmonton, Alberta, with 8 years of experience.
+              renovations in Edmonton, Alberta. With 8 years of experience, the
+              company serves residential and commercial clients across Edmonton
+              and surrounding communities.
             </p>
             <p className="flex items-center gap-2 text-gray-500 text-sm mb-8">
               <MapPin className="w-4 h-4 shrink-0" />

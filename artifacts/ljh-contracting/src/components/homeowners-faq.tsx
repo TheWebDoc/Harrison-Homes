@@ -1,7 +1,14 @@
 import { Link } from "wouter";
 import { LOCAL_ANSWERS } from "@/content/local-answers";
 
-const FAQS = [
+type FaqItem = {
+  question: string;
+  answer: string;
+  bullets?: string[];
+  afterBullets?: string;
+};
+
+const FAQS: FaqItem[] = [
   ...LOCAL_ANSWERS,
   {
     question: "How much experience does Harrison Homes have?",
@@ -11,12 +18,12 @@ const FAQS = [
   {
     question: "Can Harrison Homes take on a down-to-the-studs renovation?",
     answer:
-      "The renovation service includes full-home transformations from demolition through final finishes. Share the home's current condition and the rooms you want to change so the scope, trades, and quote can be confirmed for your project.",
+      "The renovation service covers full-home transformations from demolition through final finishes. Share the home's current condition and the rooms you want to change. This allows the team to confirm scope, required trades, and a project-specific quote.",
   },
   {
     question: "How long does a home renovation take?",
     answer:
-      "Timing depends on the size of the project, site conditions, material selections, and trade coordination. Harrison Homes discusses the expected schedule and milestones with you during planning rather than applying one timeline to every home.",
+      "Timing depends on project size, site conditions, material selections, and trade coordination. Harrison Homes discusses the expected schedule and milestones during planning. No single timeline applies to every home.",
   },
   {
     question: "How much does a renovation or custom home project cost?",
@@ -26,7 +33,7 @@ const FAQS = [
   {
     question: "What luxury kitchen and bathroom finishes can I choose?",
     answer:
-      "Finish options can be tailored to the project and budget. Depending on the scope, choices may include custom cabinetry, stone surfaces, premium tile, feature lighting, upgraded appliances, and spa-inspired shower details. Specific products and inclusions are confirmed during planning.",
+      "Finish options can be tailored to the project and budget. Depending on scope, choices may include custom cabinetry, stone surfaces, premium tile, feature lighting, upgraded appliances, and spa-inspired shower details. Specific products and inclusions are confirmed during planning.",
   },
   {
     question: "Can I discuss custom layouts and architectural design?",
@@ -41,37 +48,51 @@ const FAQS = [
   {
     question: "How will I hear about project progress?",
     answer:
-      "The project process includes planning materials, trades, and timelines before work begins, with updates at project milestones. Agree on a primary contact, update frequency, and preferred channel during consultation. When requesting a change, discuss cost and schedule effects and confirm how approval will be recorded before work proceeds.",
+      "The project process includes planning materials, trades, and timelines before work begins, with updates at key milestones. During consultation, agree on a primary contact, update frequency, and preferred communication channel. When requesting a change, discuss cost and schedule effects first, and confirm how approval will be recorded before work proceeds.",
   },
   {
     question: "What should I bring to an Edmonton urban infill consultation?",
     answer:
-      "Bring the property address, available lot information or drawings, your budget range, and your preferred layout. Discuss access, existing structures and utilities, grading, neighbouring properties, and approval requirements. The site must be assessed before feasibility, demolition scope, or a build schedule can be confirmed.",
+      "Bring the property address, available lot information or drawings, and your budget range. Share your preferred layout and any existing drawings. During the consultation, discuss access, existing structures, utilities, grading, neighbouring properties, and approval requirements. The site must be assessed before feasibility, demolition scope, or a build schedule can be confirmed.",
   },
   {
     question: "Can I prioritize luxury finishes within a set renovation budget?",
     answer:
-      "Yes, finish priorities can be discussed alongside your budget. Identify must-haves such as cabinetry, tile, lighting, or shower features, then compare alternatives for less important items. Ask for clear allowances and inclusions; product selections, existing conditions, and design changes can affect the final price.",
+      "Yes, finish priorities can be discussed alongside your budget. Identify must-haves — such as cabinetry, tile, lighting, or shower features — then compare alternatives for lower-priority items. Ask for clear allowances and a full list of inclusions. Product selections, existing conditions, and design changes can all affect the final price.",
   },
   {
     question: "How do I compare quotes for a whole-home renovation?",
     answer:
-      "Compare the same scope, not just the total price. Ask which trades, demolition, permits, materials, finish allowances, and cleanup are included, what remains provisional, and how changes are priced. Discuss payment stages and the expected schedule before deciding.",
+      "Compare the same scope, not just the total price. When reviewing quotes, confirm which of the following are included:",
+    bullets: [
+      "Trades and labour",
+      "Demolition and debris removal",
+      "Permits and inspections",
+      "Materials and finish allowances",
+      "Site cleanup",
+    ],
+    afterBullets:
+      "Ask what remains provisional and how changes are priced. Discuss payment stages and the expected schedule before deciding.",
   },
   {
     question: "Do you provide architectural drawings or work with my architect?",
     answer:
-      "Harrison Homes provides design consultation and construction input for custom layouts and finish choices. Bring your architect's drawings or design brief to discuss how they fit the scope and budget. Confirm responsibility for drawings, engineering, permits, and coordination in your project agreement, including which qualified professionals are needed and who engages them.",
+      "Harrison Homes provides design consultation and construction input for custom layouts and finish choices. Bring your architect's drawings or design brief to discuss how they fit the scope and budget. Confirm in your project agreement who is responsible for drawings, engineering, permits, and coordination — and which qualified professionals are needed and who engages them.",
   },
 ];
 
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: FAQS.map(({ question, answer }) => ({
+  mainEntity: FAQS.map(({ question, answer, bullets, afterBullets }) => ({
     "@type": "Question",
     name: question,
-    acceptedAnswer: { "@type": "Answer", text: answer },
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: bullets
+        ? `${answer} ${bullets.join(", ")}. ${afterBullets ?? ""}`.trim()
+        : answer,
+    },
   })),
 };
 
@@ -114,6 +135,18 @@ export function HomeownersFaq() {
               <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
                 {faq.answer}
               </p>
+              {faq.bullets && (
+                <ul className="mt-3 max-w-3xl list-disc pl-6 space-y-1.5 text-muted-foreground">
+                  {faq.bullets.map((bullet) => (
+                    <li key={bullet}>{bullet}</li>
+                  ))}
+                </ul>
+              )}
+              {faq.afterBullets && (
+                <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+                  {faq.afterBullets}
+                </p>
+              )}
             </details>
           ))}
         </div>

@@ -7,15 +7,19 @@ const FEATURED = [
     title: "Kitchen cabinetry and finish coordination",
     image: kitchenImage,
     alt: "Kitchen with dark cabinetry, a tiled backsplash, and under-cabinet lighting",
-    description: "This portfolio kitchen brings together dark cabinetry, a tiled backsplash, and task lighting. The combination shows how cabinetry, surfaces, and lighting contribute to a coordinated interior.",
-    planning: "For your kitchen, discuss storage, work surfaces, appliance placement, and lighting together. Confirm cabinet specifications, surface materials, and installation details before choosing finishes.",
+    description:
+      "This portfolio kitchen brings together dark cabinetry, a tiled backsplash, and task lighting. Each element serves a distinct purpose. Dark cabinetry anchors the room visually. A tiled backsplash protects surfaces and adds texture. Task lighting ensures workspaces are functional and well-lit. Together, these choices show how cabinetry, surfaces, and lighting create a coordinated interior.",
+    planning:
+      "When planning your kitchen, address storage, work surfaces, appliance placement, and lighting together — not as separate decisions. Confirm cabinet specifications, surface materials, and installation details before choosing finishes.",
   },
   {
     title: "Bathroom tile and glass shower detailing",
     image: bathroomImage,
     alt: "Bathroom with a dark vanity, light veined tile, and a glass-enclosed shower",
-    description: "This portfolio bathroom features a dark vanity, light veined tile, and a glass-enclosed shower. Tile layout and the shower enclosure are visible details to consider when planning a high-end bathroom renovation.",
-    planning: "Bring your preferences for shower access, storage, tile, and fixtures to the consultation. Waterproofing, ventilation, site conditions, and product specifications need project-specific assessment.",
+    description:
+      "This portfolio bathroom features a dark vanity, light veined tile, and a glass-enclosed shower. The tile layout creates visual continuity across the floor and walls. The glass enclosure keeps the space open while defining the shower zone. Both are concrete details to consider when planning a high-end bathroom renovation.",
+    planning:
+      "Bring your preferences for shower access, storage, tile, and fixtures to the consultation. Waterproofing, ventilation, site conditions, and product specifications need project-specific assessment.",
   },
 ];
 
@@ -100,10 +104,10 @@ export function ProjectStories() {
         </div>
         <h3 className="text-3xl font-serif text-primary text-center mb-8">8 years of experience</h3>
         <p className="max-w-3xl mx-auto text-center text-muted-foreground mb-10">
-          Harrison Homes brings 8 years of experience to your project.
+          Harrison Homes brings 8 years of experience to every project.
           Client accounts describe shower renovations, large-scale decorative
-          carpentry, and deck construction. The examples below explain the scope,
-          design input, and client-reported results.
+          carpentry, and deck construction. The examples below outline the scope,
+          design input, and results each client reported.
         </p>
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
           {STORIES.map((story) => (

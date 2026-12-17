@@ -20,7 +20,7 @@ export function ServiceArea() {
             <p className="text-xs font-semibold tracking-widest text-muted-foreground uppercase mb-3">Where We Work</p>
             <h2 className="text-4xl lg:text-5xl font-serif text-primary mb-6">Proudly Serving Edmonton &amp; Area</h2>
             <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-              Based in Edmonton, we take on residential and commercial projects across the city and surrounding communities — St. Albert, Sherwood Park, Spruce Grove, Leduc, Beaumont, and beyond.
+              Based in Edmonton, Harrison Homes takes on residential and commercial projects across the city and surrounding communities. Active service areas include St. Albert, Sherwood Park, Spruce Grove, Leduc, Beaumont, and beyond.
             </p>
             <ul className="grid grid-cols-2 gap-3 mb-10">
               {["Edmonton", "St. Albert", "Sherwood Park", "Spruce Grove", "Leduc", "Beaumont"].map((city) => (

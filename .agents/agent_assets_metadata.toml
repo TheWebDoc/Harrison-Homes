@@ -103,14 +103,14 @@ content_type = "application/octet-stream"
 id = "X6_QzLGCxxub-LMMxcGLX"
 uri = "file://artifacts/ljh-contracting/dist/harrison-homes-netlify-latest.zip"
 type = "unspecified"
-title = "Harrison Homes — Netlify ZIP"
-description = "Complete site with the new hero heading, Montserrat headings, 8 years of experience, new gallery photos, updated logos, and both blog posts."
+title = "Harrison Homes — Latest Netlify ZIP"
+description = "Complete updated website with the refreshed homepage copy, Build, renovate, repair heading, 8 years of experience, updated logos, gallery photos, and all three blog articles."
 logical_id = "ab4e33d0-e9af-4e1f-a4f7-a38c62d35994"
-content_hash = "sha256:47816f1647674289d4fed01eb036041aac5e84f8b64e7f497da1970a7cbbc581"
-size = 7127983
-mtime_ms = 1795396859325
-storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/ab4e33d0-e9af-4e1f-a4f7-a38c62d35994/dcf5a10d-b66f-4cd0-9c91-2de648f7846e"
-storage_version_token = "1795396866086534"
+content_hash = "sha256:f9e14ce183aaf5425f2d9f2c7cfcba222f779c4cccd7de3b9eaa669695921e31"
+size = 7143228
+mtime_ms = 1797484063345
+storage_uri = "gcs://replit-rams-assets-kirk/rams/assets/repl:bdce7370-0200-48fb-bfd4-3941a57c0d9b/ab4e33d0-e9af-4e1f-a4f7-a38c62d35994/0df4472a-65aa-4cf8-af67-dcbaedafa96a"
+storage_version_token = "1797484070602553"
 content_type = "application/octet-stream"
 
 [[outputs]]

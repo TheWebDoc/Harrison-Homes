@@ -6,27 +6,32 @@ const STEPS = [
   {
     icon: MessageSquare,
     title: "Consultation",
-    description: "Share your property or existing space, priorities, inspiration, target budget range, and desired timing. For a custom build, bring lot details; for a renovation, describe the current conditions and rooms involved.",
+    description:
+      "Share your property details, priorities, and inspiration. Include your target budget range and desired timing. For a custom build, bring lot details. For a renovation, describe the current conditions and the rooms involved.",
   },
   {
     icon: Ruler,
     title: "Scope & budget",
-    description: "Clarify the work, important selections, allowances, assumptions, and items that may be separate. Discuss design input and trade or consultant coordination needed for your project before agreeing on the scope.",
+    description:
+      "Clarify the scope of work, key material selections, allowances, and assumptions. Identify any items that will be handled separately. Discuss design input and trade or consultant coordination before agreeing on the final scope.",
   },
   {
     icon: MessageSquare,
     title: "Schedule",
-    description: "Review the expected sequence, selection deadlines, and key milestones. Confirm how updates and decisions will be communicated; timing depends on project scope, site conditions, selections, and trade availability.",
+    description:
+      "Review the expected sequence, selection deadlines, and key milestones. Confirm how updates and decisions will be communicated. Note that timing depends on project scope, site conditions, selections, and trade availability.",
   },
   {
     icon: Hammer,
     title: "Construction",
-    description: "Work follows the confirmed scope and sequence. You receive updates on milestones and decisions that need your input; discuss the cost and schedule effect of a requested change before it proceeds.",
+    description:
+      "Work follows the confirmed scope and sequence. You receive updates at milestones and when decisions need your input. Before any requested change proceeds, discuss its effect on cost and schedule.",
   },
   {
     icon: Sparkles,
     title: "Final walkthrough",
-    description: "Review the completed agreed work and finish details together. Ask about any outstanding items, care information, and applicable warranty documents for your project.",
+    description:
+      "Review the completed work and finish details together. Ask about any outstanding items, care requirements, and applicable warranty documents for your project.",
   },
 ];
 
@@ -45,7 +50,7 @@ export function HowWeWork() {
           </p>
           <h2 className="text-4xl lg:text-5xl font-serif text-primary mb-6">How We Work</h2>
           <p className="text-lg text-muted-foreground">
-            From first conversation to final walkthrough, we manage every phase with clarity and craft.
+            From first conversation to final walkthrough, Harrison Homes manages every phase with clarity and craft. Each step below outlines what to expect and what to prepare.
           </p>
         </div>
 
@@ -126,17 +131,18 @@ export function HowWeWork() {
           <h3 className="text-2xl font-serif text-primary mb-4">Communication and decisions during your project</h3>
           <p className="text-muted-foreground leading-relaxed mb-5">
             Project updates cover milestones and decisions that need your input.
-            During consultation, agree on your main contact, whether updates will
-            be by phone, text, email, or site meetings, and how often you need them.
-            The format and frequency should be confirmed for your project rather
-            than assumed.
+            During consultation, agree on three things: your main contact, your
+            preferred update channel (phone, text, email, or site meetings), and
+            how often you need updates. Confirm these details explicitly — do not
+            assume a default format or frequency.
           </p>
           <p className="text-muted-foreground leading-relaxed">
-            Share feedback with the project contact, including photos or reference
-            examples where useful. Before a requested change proceeds, discuss its
-            effect on scope, price, materials, and timing, and confirm how approval
-            will be recorded. Raise questions about upcoming selections early so
-            they can be considered alongside trade and delivery schedules.
+            Share feedback with your project contact. Photos or reference examples
+            help communicate preferences clearly. Before any requested change
+            proceeds, confirm its effect on scope, price, materials, and timing,
+            and agree on how approval will be recorded. Raise questions about
+            upcoming selections early so they can be coordinated with trade and
+            delivery schedules.
           </p>
         </div>
       </div>

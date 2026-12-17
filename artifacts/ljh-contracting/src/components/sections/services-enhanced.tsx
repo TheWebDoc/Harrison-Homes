@@ -16,7 +16,7 @@ export function Services() {
       title: "Home Building & Consultation",
       tagline: "From vision to keys in hand",
       description:
-        "Looking for custom home builders in Edmonton? Discuss your property, custom layout, budget, and design priorities with Harrison Homes, from initial consultation and design input through to final finishes.",
+        "Looking for custom home builders in Edmonton? Harrison Homes guides you from initial consultation and design input through to final finishes. Discuss your property, custom layout, budget, and design priorities with our team before confirming scope.",
       highlights: ["Custom home builds", "Design consultation", "Project management", "New construction finishing"],
       image: modernExteriorImg,
       imageAlt: "Backyard with a curved putting green, gravel border, and deck",
@@ -26,7 +26,7 @@ export function Services() {
       title: "Renovation Work",
       tagline: "Transform any space",
       description:
-        "Full-home transformations and high-end renovations for kitchens, bathrooms, basements, and feature walls. Discuss layouts, cabinetry, tile, lighting, and finish priorities alongside your budget and existing home.",
+        "Harrison Homes delivers full-home transformations and high-end renovations for kitchens, bathrooms, basements, and feature walls. Discuss layouts, cabinetry, tile, lighting, and finish priorities alongside your budget and existing home structure.",
       highlights: ["Custom kitchens", "Bathroom renovations", "Basement developments", "Feature walls & carpentry"],
       image: kitchenImg,
       imageAlt: "Light kitchen with island and pendant lighting",
@@ -36,7 +36,7 @@ export function Services() {
       title: "Residential & Commercial Repair",
       tagline: "Fix it right, the first time",
       description:
-        "From drywall repairs and tile work to decks, flooring, and interior finishing for commercial spaces. We bring the same attention to detail to every job, no matter the size.",
+        "From drywall repairs and tile work to decks, flooring, and commercial interior finishing, Harrison Homes applies the same attention to detail to every job. No project is too small.",
       highlights: ["Drywall & painting", "Flooring installation", "Tile work", "Commercial interior finishing"],
       image: artGalleryImg,
       imageAlt: "Gallery interior with framed art and display tables",
@@ -57,7 +57,7 @@ export function Services() {
           <p className="text-xs font-semibold tracking-widest text-muted-foreground uppercase mb-3">What We Do</p>
           <h2 className="text-4xl lg:text-5xl font-serif text-primary mb-6">Our Services</h2>
           <p className="text-lg text-muted-foreground">
-            Serving Edmonton and the surrounding area. We bring architectural visions to life with uncompromising quality — every cut, every joint, every finish executed with precision.
+            Serving Edmonton and the surrounding area. Harrison Homes brings architectural visions to life with uncompromising quality. Every cut, every joint, and every finish is executed with precision.
           </p>
         </div>
 
