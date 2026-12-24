@@ -75,6 +75,9 @@ export const pages = [
     articleHeadline:
       "How to Choose Home Builders in Edmonton: A Practical Guide for Your Custom Build",
   },
+  /* SEO-HUB-PAGE:kitchen-renovation-cost-in-edmonton:START */
+  { pathname: "/blog/kitchen-renovation-cost-in-edmonton", output: "blog/kitchen-renovation-cost-in-edmonton/index.html", title: "Kitchen Renovation Cost in Edmonton | Harrison Homes", description: "Learn what affects kitchen renovation cost in Edmonton, from layouts and cabinetry to labour, permits, and practical budgeting tips for your project today.", articleHeadline: "Kitchen Renovation Cost in Edmonton" },
+  /* SEO-HUB-PAGE:kitchen-renovation-cost-in-edmonton:END */
 ];
 
 export function getPageSchema(page) {
